@@ -1,5 +1,6 @@
 # Meteor AutoForm Hint
-Add hints to your quickForms, defined via  SimpleSchema. Compatible with bootstrap3 and bootstrap4.
+Add hints to your quickForms, defined via  SimpleSchema. Compatible with bootstrap3 and bootstrap5.
+Ready for Meteor 3 and AutoForm 7+
 
 [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 ![GitHub](https://img.shields.io/github/license/jankapunkt/meteor-autoform-hint.svg)
@@ -11,13 +12,14 @@ Add hints to your quickForms, defined via  SimpleSchema. Compatible with bootstr
 meteor add jkuester:autoform-hint
 ```
 
-If you want to use bootstrap 4 add the following package:
+If you want to use bootstrap add the following package:
 
 ```
-meteor add imajus:autoform-bootstrap4
+meteor add communitypackages:autoform-bootstrap5
 ```
 
-This will auto-override the rendering method of `afFormGroup_bootstrap3` and `afFormGroup_bootstrap4` template. The template will keep all it's original functionality. Works also with bootstrap4.
+This will auto-override the rendering method of `afFormGroup_bootstrap5` template. 
+The template will keep all it's original functionality. Works also with bootstrap5.
 
 ### Usage
 
@@ -76,4 +78,4 @@ You can also customize the position / style by defining the following css classe
 
 ### License
 
-MIT, 2018 Jan Küster
+MIT, 2026 Jan Küster
