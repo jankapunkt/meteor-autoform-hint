@@ -2,7 +2,7 @@
 
 Package.describe({
   name: 'jkuester:autoform-hint',
-  version: '0.3.1',
+  version: '1.0.0',
   // Brief, one-line summary of the package.
   summary: 'Add hints to your quickForms using SimpleSchema.',
   // URL to the Git repository containing the source code for this package.
@@ -13,10 +13,10 @@ Package.describe({
 })
 
 Package.onUse(function (api) {
-  api.versionsFrom('1.6')
+  api.versionsFrom(['1.6', '2.3', '3.0'])
   api.use('ecmascript')
-  api.use('templating@1.3.2')
-  api.use('aldeed:autoform@6.3.0')
+  api.use('templating@1.0.0')
+  api.use('aldeed:autoform@7.0.0 || 8.0.0')
   api.addFiles([
     'autoform-hint.html',
     'autoform-hint.js'
@@ -24,6 +24,7 @@ Package.onUse(function (api) {
 })
 
 Package.onTest(function (api) {
+  api.versionsFrom(['1.6', '2.3', '3.0'])
   api.use('ecmascript')
   api.use('tinytest')
   api.use('jkuester:autoform-hint')
